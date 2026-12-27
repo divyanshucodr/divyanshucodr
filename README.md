@@ -1,106 +1,141 @@
 <!-- =========================================================
-     ASH • GitHub Profile README
-     Keep ash-anime-banner.png in the repository root.
+     ❀ ASH • DIGITAL GARDEN & STUDY ❀
+     Keep ash-floral-banner.png in the repository root.
      ========================================================= -->
 
 <div align="center">
 
-<img src="./ash-anime-banner.png" width="100%" alt="Ash — anime moonlit night profile banner" />
+<img src="./ash-floral-banner.png" width="100%" alt="Ash — Midnight Blossom Banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=B9A2FF&center=true&vCenter=true&width=520&lines=Curiosity+started+it.;Code+keeps+it+going.;Always+learning.+Always+creating." alt="Typing introduction" />
+<!-- Delicate Typographic Greeting -->
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3500&pause=1000&color=F7B7C8&center=true&vCenter=true&width=550&lines=Welcome+to+Ash%27s+Digital+Garden+❀;Curiosity+planted+the+seed.;Code+keeps+it+blooming.;Always+learning.+Always+growing." alt="Typing Greeting" />
 
 <br/>
 
+<!-- Curated Moonlit Badges -->
 <a href="https://github.com/divyanshucodr">
-  <img src="https://img.shields.io/badge/GitHub-divyanshucodr-17152B?style=for-the-badge&logo=github&logoColor=E7DFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/✿_GitHub-divyanshucodr-1C1219?style=for-the-badge&logo=github&logoColor=FCEFF2" alt="GitHub" />
 </a>
-<img src="https://img.shields.io/badge/EST.-2020-292044?style=for-the-badge&labelColor=17152B&color=6D55A8" alt="Coding since 2020" />
-<img src="https://komarev.com/ghpvc/?username=divyanshucodr&style=for-the-badge&color=6D55A8&label=VISITORS" alt="Profile visitors" />
+<img src="https://img.shields.io/badge/❀_EST._2020-3A2230?style=for-the-badge&labelColor=1C1219&color=C8758E" alt="Since 2020" />
+<img src="https://komarev.com/ghpvc/?username=divyanshucodr&style=for-the-badge&color=C8758E&label=GARDEN_VISITORS" alt="Visitors" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1219,50:C8758E,100:1C1219&height=2&section=header" width="100%" alt="" />
 
-## ☾  About Me
+## ─── ❀  The Gardener Behind the Screen  ───
 
-Hey! I'm **Divyanshu Prakash**, also known as **Ash**.
+> *“A digital garden isn’t built overnight; it grows line by line, idea by idea.”*
 
-- 🎓 **Ex-Navodayan** · Currently studying at **CHS, BHU**
-- 💻 Started exploring programming in **2020**
-- ✨ Driven by curiosity and the desire to create things with code
+I’m **Divyanshu Prakash** — known around the web as **Ash**.
 
-I've been experimenting with different languages, tools, and technologies ever since. I enjoy understanding how things work, learning something new, and turning ideas into projects.
+```text
+╭─────────────────────────────────────────────────────────────╮
+│ 🏫  Ex-Navodayan • Currently studying at CHS, BHU           │
+│ 🌱  Sowed my first lines of code back in 2020               │
+│ 🔎  Driven by an obsession with how complex systems work    │
+│ 🌸  Currently cultivating Python and modern web technology  │
+╰─────────────────────────────────────────────────────────────╯
+```
+
+I like building lightweight, practical utilities, pulling apart problems, and turning ideas into tangible software. For me, coding is like tending a garden—patient, continuous, and rewarding.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1219,50:C8758E,100:1C1219&height=2" width="100%" alt="" />
+
+## ─── 🌿  Currently Cultivating  ───
+
+Right now, my main focus is a dedicated daily journey through the Python ecosystem:
 
 <div align="center">
 
-*「 Learn something. Build something. Repeat. 」*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2" width="100%" alt="" />
-
-## ⚔️  Tech & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub and VS Code" />
+<a href="https://github.com/divyanshucodr/30-Days-of-Python">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=divyanshucodr&repo=30-Days-of-Python&bg_color=1C1219&title_color=F7B7C8&icon_color=C8758E&text_color=FCEFF2&border_color=3A2230" alt="30-Days-of-Python Repository" />
+</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Currently%20exploring-Python-292044?style=flat-square&logo=python&logoColor=B9A2FF" alt="Currently exploring Python" />
-<img src="https://img.shields.io/badge/Currently%20exploring-Web%20Development-292044?style=flat-square&logo=html5&logoColor=B9A2FF" alt="Currently exploring web development" />
+<table>
+  <tr>
+    <td align="center"><b>🌱 Repository</b></td>
+    <td align="center"><b>🌸 Focus</b></td>
+    <td align="center"><b>🎯 Progress</b></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/divyanshucodr/30-Days-of-Python"><code>30-Days-of-Python</code></a></td>
+    <td>Daily algorithmic exercises, scripts, and Python fundamentals</td>
+    <td><code>In Full Bloom (Active Daily)</code></td>
+  </tr>
+</table>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2" width="100%" alt="" />
+> *Tracking daily scripts, problem-solving, and clean code practices. Feel free to explore the repo or follow along!*
 
-## 🌙  The Journey
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1219,50:C8758E,100:1C1219&height=2" width="100%" alt="" />
 
-| Chapter | Part of the story |
-|:--|:--|
-| **The beginning** | Started exploring code in 2020 |
-| **The roots** | Ex-Navodayan · CHS, BHU |
-| **The present** | Exploring Python, web development, Git and more |
-| **The direction** | Build meaningful projects and keep improving |
+## ─── 🌸  The Tech Greenhouse  ───
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2" width="100%" alt="" />
+Instead of a scattered list of icons, here is the toolkit I tend to most:
 
-## ✦  Beyond the Code
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌱 The Foundations</h4>
+      <p>Building blocks & structure</p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌿 Active Growth</h4>
+      <p>Dynamic scripting & behavior</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌸 Studio & Workflow</h4>
+      <p>Tools that keep things blooming</p>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1219,50:C8758E,100:1C1219&height=2" width="100%" alt="" />
+
+## ─── 📊  Garden Metrics  ───
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/⌘-Coding-292044?style=for-the-badge&labelColor=17152B" alt="Coding" />
-<img src="https://img.shields.io/badge/✧-Anime-292044?style=for-the-badge&labelColor=17152B" alt="Anime" />
-<img src="https://img.shields.io/badge/♞-Chess-292044?style=for-the-badge&labelColor=17152B" alt="Chess" />
-<img src="https://img.shields.io/badge/♫-Music-292044?style=for-the-badge&labelColor=17152B" alt="Music" />
-<img src="https://img.shields.io/badge/⌘-Technology-292044?style=for-the-badge&labelColor=17152B" alt="Technology" />
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=divyanshucodr&show_icons=true&bg_color=1C1219&title_color=F7B7C8&icon_color=C8758E&text_color=FCEFF2&border_color=3A2230" alt="GitHub Stats" />
+<img height="155" src="https://streak-stats.demolab.com/?user=divyanshucodr&background=1C1219&border=3A2230&stroke=3A2230&ring=C8758E&fire=F7B7C8&currStreakNum=FCEFF2&sideNums=FCEFF2&currStreakLabel=F7B7C8&sideLabels=F7B7C8&dates=D8A8B6" alt="GitHub Streak" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1219,50:C8758E,100:1C1219&height=2" width="100%" alt="" />
 
-## ✧  What I'm Working Towards
+## ─── 🍵  Evening Musings & Pleasures  ───
 
-<div align="center">
+When the terminal goes dark and study hours finish, you can usually find me:
 
-**Learn continuously · Build meaningful things · Become a better developer**
-
-One line of code, one idea, and one step at a time.
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17152B,50:6D55A8,100:17152B&height=2" width="100%" alt="" />
+```text
+ 💻 Programming  ──  Designing small scripts & automating routines
+ ⚙️ Technology   ──  Keeping up with hardware, open source, and web trends
+ 🌸 Anime        ──  Relaxing with cinematic stories and worldbuilding
+ ♞ Chess        ──  Strategic endgames and puzzle rushes
+ ♫ Music        ──  Background soundtracks for focused coding sessions
+```
 
 <br/>
 
 <div align="center">
 
-*“Curiosity started it. Code keeps it going.”*
+*“The forest grew from single seeds, and software grows from simple lines.”*
 
-**Still learning. Still exploring. ✨**
+**Thank you for visiting my corner of GitHub ❀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:49366F,100:17152B&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1219,50:7A3E54,100:1C1219&height=100&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
